@@ -1,0 +1,26 @@
+<html>
+<head>
+	<title>My DOM</title>
+</head>
+<body>
+	<!-- h1 heading with id="one" so JavaScript can find it -->
+	<h1 id="one">My program</h1>
+
+	<!-- A simple paragraph -->
+	<p>This is a welcome message</p>
+
+	<!-- Another heading -->
+	<h2>Ultra tech. of Rishi</h2>
+
+	<!-- Another paragraph -->
+	<p>This is the aroma of technology</p>
+
+	<script>
+		// Get the element whose id is "one"
+		var text = document.getElementById("one").innerHTML;
+
+		// Show the text content inside an alert box
+		alert("The text is " + text);
+	</script>
+</body>
+</html>
